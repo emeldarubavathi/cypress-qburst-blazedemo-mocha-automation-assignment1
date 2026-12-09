@@ -1,0 +1,3 @@
+
+name,address,city,state,zipCode,cardType,creditCardNumber,month,year,nameOnCard,rememberMe
+Alex Morgan,123 Test Street,Portland,OR,97201,Visa,4111111111111111,12,2028,Alex Morgan,true
